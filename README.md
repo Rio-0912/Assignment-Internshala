@@ -1,7 +1,7 @@
 # AI Search Visibility Tracker
 ### *Advanced Multi-Tenant Analytics Platform*
 
-> **Live Demo**: *[View the deployed application showcasing all implemented features]*
+> **Live Demo**: https://drive.google.com/file/d/1OoKYyUIyE9iNrZUb1k9tfmgZDjk6yX6c/view?usp=sharing
 
 **Test Login**: 
 ```bash
